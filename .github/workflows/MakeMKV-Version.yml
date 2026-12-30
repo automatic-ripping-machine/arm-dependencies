@@ -63,7 +63,7 @@ jobs:
       - name: Fetch MakeMKV version history
         if: env.skip == 'false'
         run: |
-          VERSION_HISTORY=$(curl -s https://www.makemkv.com/download/history.html \
+          VERSION_HISTORY=$(curl -s https://www.makemkv.com/download/history \
             | sed -n -e "/MakeMKV v${MAKEMKV_VERSION}/,/MakeMKV v/ p" \
             | sed -e '$d' \
             | sed 's/<[^>]*>//g')
